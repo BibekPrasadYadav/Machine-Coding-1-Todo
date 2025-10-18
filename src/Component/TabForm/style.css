@@ -1,0 +1,35 @@
+.main-container {
+  width: 100%;
+  border: 2px solid black;
+}
+
+.tab-container {
+  display: flex;
+  flex-direction: row;
+}
+
+.tab {
+  border: 2px solid black;
+  padding: 5px;
+  cursor: "pointer";
+}
+
+.tab.selected {
+  background: green;
+  color: white;
+}
+
+.profile-container {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 5px;
+}
+
+.button {
+  margin-top: 5px;
+}
+
+.checkbox {
+  display: flex;
+}

@@ -1,0 +1,40 @@
+.tab-container {
+  display: flex;
+  flex-direction: row;
+}
+
+.tab {
+  border: 1px solid black;
+  padding: 5px;
+}
+
+.tab.selected {
+  background: green;
+}
+
+.tab-component {
+  margin-top: 10px;
+  border: 1px solid black;
+  height: 200px;
+}
+
+.profile-container {
+  display: flex;
+  flex-direction: column;
+  /* align-items: flex-start; */
+  padding: 5px;
+}
+
+.input-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 5px;
+}
+
+.checkbox-container {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  margin-top: 5px;
+}

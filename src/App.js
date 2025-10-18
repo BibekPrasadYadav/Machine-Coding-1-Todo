@@ -6,6 +6,10 @@ import MemoHooks from "./Component/MemoHooks/MemoHooks";
 import Pagination from "./Component/Pagination/Pagination";
 import InfiniteScroll from "./Component/Pagination/InfiniteScroll";
 import InfiniteV2 from "./Component/Pagination/InfiniteV2";
+import TabForm from "./Component/TabFormV2/TabForm";
+import Debounce from "./Component/DebounceThrottle/Debounce";
+import Reduce from "./Component/MemoHooks/Reduce"
+import Callback from "./Component/MemoHooks/Callback"
 export default function App() {
   return (
     <div className="App">
@@ -13,10 +17,16 @@ export default function App() {
 
       {/* <Stopwatch /> */}
       {/* <FileUpload /> */}
-      {/* <MemoHooks/> */}
+      {/* <MemoHooks /> */}
+      {/* <Reduce/> */}
       {/* <Pagination /> */}
       {/* <InfiniteScroll /> */}
-      <InfiniteV2 />
+      {/* <InfiniteV2 /> */}
+      {/* <TabForm /> */}
+      {/* <TabForm /> */}
+      {/* <Debounce /> */}
+
+      <Callback/>
     </div>
   );
 }
